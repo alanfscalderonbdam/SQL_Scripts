@@ -1,0 +1,6 @@
+FOREIGN KEY (atributo) REFERENCES tabla (clave_primaria);
+DROP TABLE tabla CASCADE CONSTRAINTS;
+PK_Tabla
+FK_Tabla_TABLAREFERENCIADA
+CK_
+DF_
