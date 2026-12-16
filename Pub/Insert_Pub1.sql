@@ -59,6 +59,7 @@ VALUES (
     'Ñ' -- nombre
     'LF01', -- licencia fiscal
     '' , --domicilio
+    'hoor',
     01/01/26, -- fecha apertura
     '9'
 );
@@ -183,6 +184,59 @@ VALUES (
      -1,
      -1,
     'PUB11',
+);
+
+-- existencias error
+INSERT INTO existencias (
+    cod_articulo,
+    nombre,
+    cantidad,
+    precio,
+    cod_pub
+)
+VALUES (
+    'ex01',
+    'frijoles',
+     0,
+     0,
+    'PUB11',
+);
+
+-- Pub_Empleado1
+INSERT INTO pub_empleado (
+    cod_pub,
+    dni_empleado,
+    funcion
+)
+VALUES (
+    'PUB01',
+    'dni1',
+    'SEGURIDAD'
+);
+
+
+-- Pub_Empleado2
+INSERT INTO pub_empleado (
+    cod_pub,
+    dni_empleado,
+    funcion
+)
+VALUES (
+    'PUB02',
+    'dni2',
+    'CAMARERO'
+);
+
+-- Pub_Empleado2
+INSERT INTO pub_empleado (
+    cod_pub,
+    dni_empleado,
+    funcion
+)
+VALUES (
+    'PUB09',
+    'dni9',
+    'CAMARO'
 );
 
 
